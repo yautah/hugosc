@@ -1,0 +1,11 @@
+{
+	"id": "image-magick",
+	"name": "Pixkit",
+	"version": "3.0.1",
+	"minAppVersion": "1.13.0",
+	"description": "Resize, crop, rotate, compress and convert images in your vault.",
+	"author": "Abdulkader Safi",
+	"authorUrl": "https://abdulkadersafi.com",
+	"fundingUrl": "https://ko-fi.com/abdulkadersafi",
+	"isDesktopOnly": false
+}
