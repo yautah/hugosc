@@ -1,5 +1,5 @@
 {
-  "theme": "media",
+  "theme": "colorful",
   "themeColor": "blue",
   "customColor": "#0366d6",
   "quoteCalloutStyleMode": "theme",
@@ -12,13 +12,33 @@
   "enableWatermark": false,
   "showImageCaption": true,
   "normalizeChinesePunctuation": true,
-  "wechatAccounts": [],
-  "defaultAccountId": "",
+  "wechatAccounts": [
+    {
+      "id": "mx1jbq7s4bhvu7rxe",
+      "name": "皇室小蜜",
+      "appId": "wxf127bbadc3ac4396",
+      "appSecret": "edd96d5ad07ed7ddd57be957be0925b9",
+      "author": "皇家劝退师",
+      "contentSourceUrl": "",
+      "openComment": true,
+      "onlyFansCanComment": true
+    }
+  ],
+  "defaultAccountId": "mx1jbq7s4bhvu7rxe",
   "proxyUrl": "",
   "clientId": "wp_dev_mrxn4eg43jpmx0slsba",
   "draftCache": {
     "version": 1,
-    "articles": {}
+    "articles": {
+      "posts/clashroyale/2026-11-28/archer-queen-evolution-december-2026/index.md": {
+        "sourcePath": "posts/clashroyale/2026-11-28/archer-queen-evolution-december-2026/index.md",
+        "mediaId": "-Yqz9qv9YCqh3okTKFJes-Ov2Xj7VPTdzJCtsoieSsl4Pvl19xhXNAQt7Ov0oK3m",
+        "accountId": "mx1jbq7s4bhvu7rxe",
+        "title": "皇室战争觉醒弓箭女皇登场！伤害翻倍，群体隐身，买一赠二自带两个隐形弓箭手～",
+        "index": 0,
+        "updatedAt": 1795938435937
+      }
+    }
   },
   "usePhoneFrame": true,
   "sidePadding": 8,
@@ -39,24 +59,595 @@
   "headingStyle": "default",
   "enableFrontmatterInterpolation": true,
   "multiPlatformSync": {
-    "enabled": false,
+    "enabled": true,
     "port": 9527,
     "token": "",
     "allowRemote": false,
-    "supportedPlatforms": [],
-    "selectedPlatforms": [],
+    "supportedPlatforms": [
+      {
+        "id": "xiaohongshu",
+        "name": "小红书",
+        "homepage": "https://creator.xiaohongshu.com/publish/publish?from=menu&target=article",
+        "icon": "https://www.xiaohongshu.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "zhihu",
+        "name": "知乎",
+        "homepage": "https://www.zhihu.com",
+        "icon": "https://static.zhihu.com/static/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload",
+          "tags",
+          "cover"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "weibo",
+        "name": "微博",
+        "homepage": "https://card.weibo.com/article/v5/editor",
+        "icon": "https://weibo.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload",
+          "cover"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "douyin",
+        "name": "抖音图文",
+        "homepage": "https://creator.douyin.com",
+        "icon": "https://lf1-cdn-tos.bytegoofy.com/goofy/ies/douyin_web/public/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "toutiao",
+        "name": "头条号",
+        "homepage": "https://mp.toutiao.com/profile_v4/graphic/publish",
+        "icon": "https://sf1-ttcdn-tos.pstatp.com/obj/ttfe/pgcfe/sz/mp_logo.png",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload",
+          "cover"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "bilibili",
+        "name": "哔哩哔哩",
+        "homepage": "https://member.bilibili.com/platform/upload/text",
+        "icon": "https://www.bilibili.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "csdn",
+        "name": "CSDN",
+        "homepage": "https://editor.csdn.net/md/",
+        "icon": "https://g.csdnimg.cn/static/logo/favicon32.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "yuque",
+        "name": "语雀",
+        "homepage": "https://www.yuque.com/dashboard",
+        "icon": "https://gw.alipayobjects.com/zos/rmsportal/UTjFYEzMSYVwzxIGVhMu.png",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "jianshu",
+        "name": "简书",
+        "homepage": "https://www.jianshu.com",
+        "icon": "https://www.jianshu.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload",
+          "categories"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "smzdm",
+        "name": "什么值得买",
+        "homepage": "https://post.smzdm.com/tougao/",
+        "icon": "https://www.smzdm.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "juejin",
+        "name": "掘金",
+        "homepage": "https://juejin.cn",
+        "icon": "https://lf-web-assets.juejin.cn/obj/juejin-web/xitu_juejin_web/static/favicons/favicon-32x32.png",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload",
+          "categories",
+          "tags",
+          "cover"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "baijiahao",
+        "name": "百家号",
+        "homepage": "https://baijiahao.baidu.com/",
+        "icon": "https://www.baidu.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "douban",
+        "name": "豆瓣",
+        "homepage": "https://www.douban.com/topic/create?subtype=note",
+        "icon": "https://www.douban.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "sohu",
+        "name": "搜狐号",
+        "homepage": "https://mp.sohu.com/mpfe/v3/main/first/page?newsType=1",
+        "icon": "https://mp.sohu.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "xueqiu",
+        "name": "雪球",
+        "homepage": "https://mp.xueqiu.com/writeV2",
+        "icon": "https://xqdoc.imedao.com/17aebcfb84a145d33fc18679.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "woshipm",
+        "name": "人人都是产品经理",
+        "homepage": "https://www.woshipm.com",
+        "icon": "https://www.woshipm.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "51cto",
+        "name": "51CTO",
+        "homepage": "https://blog.51cto.com/blogger/publish",
+        "icon": "https://blog.51cto.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "imooc",
+        "name": "慕课手记",
+        "homepage": "https://www.imooc.com/article",
+        "icon": "https://www.imooc.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "oschina",
+        "name": "开源中国",
+        "homepage": "https://my.oschina.net",
+        "icon": "https://www.oschina.net/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "segmentfault",
+        "name": "思否",
+        "homepage": "https://segmentfault.com/user/draft",
+        "icon": "https://imgcache.iyiou.com/Company/2016-05-11/cf-segmentfault.jpg",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "cnblogs",
+        "name": "博客园",
+        "homepage": "https://www.cnblogs.com",
+        "icon": "https://www.cnblogs.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "eastmoney",
+        "name": "东方财富",
+        "homepage": "https://mp.eastmoney.com",
+        "icon": "https://mp.eastmoney.com/collect/pc_article/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload",
+          "cover"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "dayu",
+        "name": "大鱼号",
+        "homepage": "https://mp.dayu.com/dashboard/account/profile",
+        "icon": "https://image.uc.cn/s/uae/g/1v/images/index/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "netease",
+        "name": "网易号",
+        "homepage": "https://mp.163.com/#/article-publish",
+        "icon": "https://static.ws.126.net/163/f2e/news/yxybd_pc/resource/static/share-icon.png",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "sohufocus",
+        "name": "搜狐焦点",
+        "homepage": "https://mp.focus.cn/fe/index.html#/info/draft",
+        "icon": "https://mp.focus.cn/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "x",
+        "name": "X (Twitter)",
+        "homepage": "https://x.com/compose/post",
+        "icon": "https://abs.twimg.com/favicons/twitter.3.ico",
+        "capabilities": [],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      },
+      {
+        "id": "yidian",
+        "name": "一点号",
+        "homepage": "https://mp.yidianzixun.com",
+        "icon": "https://www.yidianzixun.com/favicon.ico",
+        "capabilities": [
+          "article",
+          "draft",
+          "image_upload"
+        ],
+        "authStatus": "",
+        "authKnown": false,
+        "authenticated": false,
+        "username": "",
+        "error": ""
+      }
+    ],
+    "selectedPlatforms": [
+      "xiaohongshu",
+      "baijiahao"
+    ],
     "connection": {
-      "status": "untested",
-      "checkedAt": 0,
-      "platforms": [],
-      "message": "",
-      "capabilities": {}
+      "status": "connected",
+      "checkedAt": 1795937939779,
+      "platforms": [
+        {
+          "id": "xiaohongshu",
+          "name": "小红书",
+          "homepage": "",
+          "icon": "",
+          "capabilities": [],
+          "authStatus": "",
+          "authKnown": true,
+          "authenticated": true,
+          "username": "皇室小蜜",
+          "error": ""
+        },
+        {
+          "id": "baijiahao",
+          "name": "百家号",
+          "homepage": "",
+          "icon": "",
+          "capabilities": [],
+          "authStatus": "",
+          "authKnown": false,
+          "authenticated": false,
+          "username": "",
+          "error": ""
+        }
+      ],
+      "message": "已连接，连接令牌已通过插件校验。未读取平台登录状态。",
+      "capabilities": {
+        "enqueueSyncArticle": true,
+        "listSupportedPlatforms": true,
+        "checkAuth": true,
+        "getSyncTask": true,
+        "getSyncTaskLink": true,
+        "openSyncTask": true,
+        "getAuthSnapshot": true,
+        "quotaPolicy": true,
+        "remotePolicy": true,
+        "proLicensed": true
+      }
     },
-    "recentTasks": [],
-    "connectedClients": [],
-    "pairedClients": [],
+    "recentTasks": [
+      {
+        "syncId": "sync_1795924633495_bt1grqtjc",
+        "title": "皇室战争觉醒弓箭女皇登场！伤害翻倍，群体隐身，买一赠二自带两个隐形弓箭手～",
+        "platforms": [
+          "xiaohongshu",
+          "baijiahao"
+        ],
+        "createdAt": 1795924633544
+      },
+      {
+        "syncId": "sync_1795923899281_wc2i0j7yj",
+        "title": "皇室战争觉醒弓箭女皇登场！伤害翻倍，群体隐身，买一赠二自带两个隐形弓箭手～",
+        "platforms": [
+          "xiaohongshu",
+          "baijiahao"
+        ],
+        "createdAt": 1795923899332
+      }
+    ],
+    "connectedClients": [
+      {
+        "extensionInstanceId": "c5ee5c2e-4e0d-4dd8-94c4-8e0e6ac0d3d6",
+        "browserName": "chrome",
+        "profileLabel": "",
+        "capabilities": {
+          "enqueueSyncArticle": true,
+          "listSupportedPlatforms": true,
+          "getAuthSnapshot": true,
+          "openSyncTask": true,
+          "quotaPolicy": true,
+          "remotePolicy": true,
+          "proLicensed": false
+        },
+        "license": {
+          "state": "free",
+          "observedAt": 1795923861855
+        },
+        "extensionVersion": "0.3.2",
+        "status": "disconnected",
+        "lastSeenAt": 1795924436866,
+        "firstConnectedAt": 1795923861856,
+        "lastConnectedAt": 1795923861856
+      },
+      {
+        "extensionInstanceId": "19c4ed7c-8df3-4ed1-b334-970c46146f2c",
+        "browserName": "chrome",
+        "profileLabel": "",
+        "capabilities": {
+          "enqueueSyncArticle": true,
+          "listSupportedPlatforms": true,
+          "getAuthSnapshot": true,
+          "openSyncTask": true,
+          "quotaPolicy": true,
+          "remotePolicy": true,
+          "proLicensed": true
+        },
+        "license": {
+          "state": "pro",
+          "observedAt": 1795924595454
+        },
+        "extensionVersion": "0.3.2",
+        "status": "disconnected",
+        "lastSeenAt": 1795974370605,
+        "firstConnectedAt": 1795924595456,
+        "lastConnectedAt": 1795924595456
+      }
+    ],
+    "pairedClients": [
+      {
+        "extensionInstanceId": "19c4ed7c-8df3-4ed1-b334-970c46146f2c",
+        "credentialHash": "a7dffc84d3cbb496c93114a9269b4bdf53cc6a710386c390209ee150a6d3c4e7",
+        "pairedAt": 1795924591163,
+        "browserName": "chrome",
+        "profileLabel": ""
+      }
+    ],
     "pendingClients": [],
-    "policyCache": null
+    "policyCache": {
+      "payload": {
+        "productId": "obsidian-publisher",
+        "policyVersion": 1,
+        "issuedAt": "2026-11-29T03:44:59.154Z",
+        "expiresAt": "2026-11-30T03:44:59.154Z",
+        "quota": {
+          "mode": "daily_platform_count",
+          "freeLimit": 3
+        },
+        "minExtensionVersion": "0.3.0",
+        "minObsidianPluginVersion": "2.10.0",
+        "forceUpgradeExtension": true,
+        "forceUpgradeObsidianPlugin": true,
+        "proUpgradeUrl": "https://xiaoweibox.top/obsidian-publisher/pro",
+        "extensionUpgradeUrl": "https://xiaoweibox.top/obsidian-publisher/download",
+        "obsidianPluginUpgradeUrl": "obsidian://show-plugin?id=wechat-converter"
+      },
+      "signature": "5NbQp2Gg29xHuTouGTi7aU1_Dfdq-tY57IiXKzmM09EqRo6iqGljY6pf1g9dLrFbEJ9_dGjo2Qr8l0c1Xq5pDQ",
+      "cachedAt": 1795923899
+    }
   },
   "feishuSync": {
     "enabled": false,
@@ -94,7 +685,7 @@
   },
   "unsplashAccessKey": "",
   "cardDefaults": {
-    "themeId": "simple-white",
+    "themeId": "neon-purple",
     "ratioId": "3:4",
     "fontSize": 14,
     "lineHeight": 1.7,
@@ -104,6 +695,8 @@
     "watermarkText": "",
     "exportRoot": "卡片导出"
   },
-  "dismissedPromoIds": [],
+  "dismissedPromoIds": [
+    "2026-double-11"
+  ],
   "cardCoverDefaultMigrated": true
 }
