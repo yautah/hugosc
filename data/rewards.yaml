@@ -19,7 +19,7 @@ games:
     class: clash
 
 source:
-  synced_at: "2026-11-30"
+  synced_at: "2026-12-01"
 
 items:
   - id: bs-669
@@ -32,7 +32,7 @@ items:
     redeem_url: "https://store.supercell.com/brawlstars/product/black-friday-freebie-/7a2e31b1?boost=PERIADO"
     image: "images/rewards/brawlstars/bs-669.webp"
     status: active
-    verified_at: "2026-11-30"
+    verified_at: "2026-12-01"
     expires_at: "2026-11-30"
   - id: coc-670
     game: clashofclans
@@ -43,8 +43,8 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/clashofclans/product/free-gift-/3934b7e2"
     image: "images/rewards/clashofclans/coc-670.webp"
-    status: active
-    verified_at: "2026-11-30"
+    status: expired
+    verified_at: "2026-12-01"
     expires_at: "2026-11-30"
   - id: cr-662
     game: clashroyale
@@ -103,8 +103,8 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/clashofclans?voucher=1e9fec24-a79a-4dad-9c6a-6e943a5f3443&boost=periado"
     image: "images/rewards/clashofclans/coc-663.webp"
-    status: active
-    verified_at: "2026-11-30"
+    status: expired
+    verified_at: "2026-12-01"
     expires_at: ""
   - id: coc-659
     game: clashofclans
@@ -115,8 +115,8 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/clashofclans/product/free-gift-/b9b1ca84"
     image: "images/rewards/clashofclans/coc-659.webp"
-    status: active
-    verified_at: "2026-11-29"
+    status: expired
+    verified_at: "2026-12-01"
     expires_at: "2026-12-03"
   - id: coc-658
     game: clashofclans
@@ -127,8 +127,8 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/clashofclans/product/free-gift-/f149205"
     image: "images/rewards/clashofclans/coc-658.webp"
-    status: active
-    verified_at: "2026-11-29"
+    status: expired
+    verified_at: "2026-12-01"
     expires_at: "2026-12-03"
   - id: cr-654
     game: clashroyale
@@ -416,7 +416,7 @@ items:
     redeem_url: "https://store.supercell.com/clashofclans"
     image: "images/rewards/clashofclans/coc-579.webp"
     status: active
-    verified_at: "2026-11-29"
+    verified_at: "2026-12-01"
     expires_at: "2026-12-01"
   - id: bs-573
     game: brawlstars
@@ -1940,7 +1940,7 @@ items:
     redeem_url: "https://link.clashofclans.com/en/?action=voucher&code=c1929e8e-e495-4096-a859-84008ba2209a"
     image: "images/rewards/clashofclans/coc-14.webp"
     status: active
-    verified_at: "2026-07-23"
+    verified_at: "2026-12-01"
     expires_at: ""
   - id: coc-580
     game: clashofclans

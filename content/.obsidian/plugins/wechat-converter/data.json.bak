@@ -1,5 +1,5 @@
 {
-  "theme": "colorful",
+  "theme": "media",
   "themeColor": "blue",
   "customColor": "#0366d6",
   "quoteCalloutStyleMode": "theme",
@@ -611,7 +611,7 @@
           "observedAt": 1795924595454
         },
         "extensionVersion": "0.3.2",
-        "status": "connected",
+        "status": "disconnected",
         "lastSeenAt": 1795974370605,
         "firstConnectedAt": 1795924595456,
         "lastConnectedAt": 1795924595456
