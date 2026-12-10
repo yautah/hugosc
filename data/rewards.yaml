@@ -19,7 +19,7 @@ games:
     class: clash
 
 source:
-  synced_at: "2026-12-07"
+  synced_at: "2026-12-10"
 
 items:
   - id: cr-685
@@ -31,8 +31,20 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/clashroyale/product/gold/7cf726c4"
     image: "images/rewards/clashroyale/cr-685.webp"
+    status: expired
+    verified_at: "2026-12-10"
+    expires_at: "2026-12-11"
+  - id: cr-695
+    game: clashroyale
+    title: "1 个表情"
+    original_title: "x1 Emote"
+    type: cosmetic
+    type_label: "表情"
+    redeem_type: official_page
+    redeem_url: "https://store.supercell.com/clashroyale/product/emote/11ba9af7"
+    image: "images/rewards/clashroyale/cr-695.webp"
     status: active
-    verified_at: "2026-12-06"
+    verified_at: "2026-12-10"
     expires_at: "2026-12-11"
   - id: bs-683
     game: brawlstars
@@ -46,6 +58,18 @@ items:
     status: active
     verified_at: "2026-12-06"
     expires_at: "2027-01-02"
+  - id: bs-528
+    game: brawlstars
+    title: "75 金币"
+    original_title: "x75 Coins"
+    type: resource
+    type_label: "金币"
+    redeem_type: official_page
+    redeem_url: "https://store.supercell.com/brawlstars/product/freebie--/4e567c03?boost=PERIADO"
+    image: "images/rewards/brawlstars/bs-528.webp"
+    status: active
+    verified_at: "2026-12-10"
+    expires_at: "2026-12-10"
   - id: coc-689
     game: clashofclans
     title: "5 个宝石"
@@ -67,9 +91,21 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/clashofclans/product/free-gift-/e11bf9b"
     image: "images/rewards/clashofclans/coc-692.webp"
-    status: active
-    verified_at: "2026-12-07"
+    status: expired
+    verified_at: "2026-12-10"
     expires_at: "2026-12-07"
+  - id: coc-697
+    game: clashofclans
+    title: "11.5 万金币"
+    original_title: "x115000 Gold"
+    type: resource
+    type_label: "金币"
+    redeem_type: official_page
+    redeem_url: "https://store.supercell.com/clashofclans/product/free-gift-/709313cc"
+    image: "images/rewards/clashofclans/coc-697.webp"
+    status: active
+    verified_at: "2026-12-10"
+    expires_at: "2026-12-10"
   - id: cr-674
     game: clashroyale
     title: "国王加油表情和 5 万金币"
@@ -283,8 +319,8 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/brawlstars/product/gems/db31bef9?boost=PERIADO"
     image: "images/rewards/brawlstars/bs-617.webp"
-    status: active
-    verified_at: "2026-11-19"
+    status: expired
+    verified_at: "2026-12-10"
     expires_at: "2026-12-03"
   - id: coc-639
     game: clashofclans
@@ -991,8 +1027,8 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/brawlstars/product/freebie--/e5c2ebb9?boost=PERIADO"
     image: "images/rewards/brawlstars/bs-519.webp"
-    status: active
-    verified_at: "2026-12-07"
+    status: expired
+    verified_at: "2026-12-10"
     expires_at: ""
   - id: bs-516
     game: brawlstars
