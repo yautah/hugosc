@@ -19,7 +19,7 @@ games:
     class: clash
 
 source:
-  synced_at: "2026-12-10"
+  synced_at: "2026-12-11"
 
 items:
   - id: cr-685
@@ -67,8 +67,8 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/brawlstars/product/freebie--/4e567c03?boost=PERIADO"
     image: "images/rewards/brawlstars/bs-528.webp"
-    status: active
-    verified_at: "2026-12-10"
+    status: expired
+    verified_at: "2026-12-11"
     expires_at: "2026-12-10"
   - id: coc-689
     game: clashofclans
@@ -103,9 +103,21 @@ items:
     redeem_type: official_page
     redeem_url: "https://store.supercell.com/clashofclans/product/free-gift-/709313cc"
     image: "images/rewards/clashofclans/coc-697.webp"
-    status: active
-    verified_at: "2026-12-10"
+    status: expired
+    verified_at: "2026-12-11"
     expires_at: "2026-12-10"
+  - id: coc-698
+    game: clashofclans
+    title: "11.5 万圣水"
+    original_title: "x115000 Elixir"
+    type: resource
+    type_label: "圣水"
+    redeem_type: official_page
+    redeem_url: "https://store.supercell.com/clashofclans/product/free-gift-/460086dc"
+    image: "images/rewards/clashofclans/coc-698.webp"
+    status: active
+    verified_at: "2026-12-11"
+    expires_at: "2026-12-11"
   - id: cr-674
     game: clashroyale
     title: "国王加油表情和 5 万金币"
@@ -115,8 +127,8 @@ items:
     redeem_type: direct_link
     redeem_url: "https://link.clashroyale.com/?action=voucher&code=0f0edf28-c672-4bf1-8d6c-309de172347d"
     image: "images/rewards/clashroyale/cr-674.webp"
-    status: active
-    verified_at: "2026-12-02"
+    status: expired
+    verified_at: "2026-12-11"
     expires_at: ""
   - id: bs-669
     game: brawlstars
@@ -1085,11 +1097,11 @@ items:
     type: resource
     type_label: "闪闪币"
     redeem_type: official_page
-    redeem_url: "https://store.supercell.com/brawlstars/product/freebie--/21010095"
+    redeem_url: "https://store.supercell.com/brawlstars/product/freebie--/48085d99?boost=PERIADO"
     image: "images/rewards/brawlstars/bs-481.webp"
-    status: expired
-    verified_at: "2026-10-05"
-    expires_at: ""
+    status: active
+    verified_at: "2026-12-11"
+    expires_at: "2026-12-11"
   - id: bs-474
     game: brawlstars
     title: "1 个宇宙宝箱"
