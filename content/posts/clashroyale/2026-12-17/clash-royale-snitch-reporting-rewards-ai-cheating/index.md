@@ -19,7 +19,7 @@ author: 皇家劝退师
 source_url: https://mp.weixin.qq.com/s/YuRH4Bs2ramxVwgl13P5Bw
 wechat:
   template: redream-obsidian-blue
-draft: true
+draft: false
 home_pinned: -100
 ---
 
