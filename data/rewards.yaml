@@ -19,7 +19,7 @@ games:
     class: clash
 
 source:
-  synced_at: "2026-12-27"
+  synced_at: "2026-12-28"
 
 items:
   - id: cr-702
@@ -65,11 +65,11 @@ items:
     type: cosmetic
     type_label: "表情"
     redeem_type: official_page
-    redeem_url: "https://store.supercell.com/clashroyale/product/emote/11ba9af7"
+    redeem_url: "https://store.supercell.com/clashroyale"
     image: "images/rewards/clashroyale/cr-695.webp"
     status: active
-    verified_at: "2026-12-10"
-    expires_at: "2026-12-11"
+    verified_at: "2026-12-28"
+    expires_at: "2027-01-01"
   - id: bs-683
     game: brawlstars
     title: "10 个宝石"
@@ -118,6 +118,18 @@ items:
     status: active
     verified_at: "2026-12-27"
     expires_at: ""
+  - id: coc-735
+    game: clashofclans
+    title: "5 个宝石"
+    original_title: "x5 Gems"
+    type: resource
+    type_label: "宝石"
+    redeem_type: official_page
+    redeem_url: "https://store.supercell.com/clashofclans"
+    image: "images/rewards/clashofclans/coc-735.webp"
+    status: active
+    verified_at: "2026-12-28"
+    expires_at: "2026-12-28"
   - id: coc-689
     game: clashofclans
     title: "5 个宝石"
