@@ -17,6 +17,7 @@ tags:
 wechat:
   template: redream-obsidian-blue
 draft: false
+home_pinned: -100
 ---
 
 话不多说，先说重点。

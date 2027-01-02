@@ -17,6 +17,7 @@ tags:
 wechat:
   template: redream-obsidian-blue
 draft: false
+home_pinned: -92
 ---
 
 下赛季全新的肉鸽 PVE 模式终于揭晓了！

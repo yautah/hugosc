@@ -17,6 +17,7 @@ tags:
 wechat:
   template: redream-obsidian-blue
 draft: false
+home_pinned: -90
 ---
 
 合合奇兵 第 13 赛季的更新来了！

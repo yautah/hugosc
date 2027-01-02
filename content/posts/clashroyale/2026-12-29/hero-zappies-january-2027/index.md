@@ -17,6 +17,7 @@ tags:
 wechat:
   template: redream-obsidian-blue
 draft: false
+home_pinned: -99
 ---
 
 精英小电车是皇室战争中第 19 位精英，将于 1 月 4 日随新赛季同步上线。

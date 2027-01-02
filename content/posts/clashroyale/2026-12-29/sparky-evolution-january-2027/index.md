@@ -17,6 +17,7 @@ tags:
 wechat:
   template: redream-obsidian-blue
 draft: false
+home_pinned: -99
 ---
 
 觉醒电磁炮，是皇室战争中第 47 张觉醒卡，是自公主之后的第 6 张传奇卡迎来了觉醒。
